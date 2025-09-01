@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [ "common", "server","web"]
+
+[workspace.dependencies]
+gloo-net = "0.6.0"
+leptos = { version = "0.8.6", features = ["csr"] }
+leptos_router = "0.8.5"
+serde = { version = "1.0.219", features = ["derive"] }
+axum = "0.8.4"
+chrono = "0.4.41"
+sqlx = { version = "0.8.6", features = ["sqlite", "runtime-tokio"] }
+tokio = { version = "1.47.1", features = ["macros", "rt-multi-thread"] }
+tower-http = { version = "0.6.6", features = ["cors"] }

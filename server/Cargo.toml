@@ -1,0 +1,12 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = {workspace = true}
+chrono = {workspace = true}
+common = { version = "0.1.0", path = "../common" }
+sqlx = {workspace = true}
+tokio = {workspace = true}
+tower-http = {workspace = true}

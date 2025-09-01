@@ -1,0 +1,11 @@
+[package]
+name = "web"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+common = { version = "0.1.0", path = "../common" }
+gloo-net = { workspace = true }
+leptos = { workspace = true }
+leptos_router = { workspace = true }
+serde = { workspace = true }
